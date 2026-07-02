@@ -259,3 +259,11 @@ footer { padding: 4rem; text-align: center; border-top: 1px solid var(--border);
   border: 1px solid rgba(139, 92, 246, 0.3);
   letter-spacing: 0.3px;
 }
+
+
+.profile-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
