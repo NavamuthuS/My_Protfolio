@@ -7,6 +7,28 @@
 <link rel="stylesheet" href="style.css">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<style>
+  .profile-frame {
+    position: relative;
+    width: 300px;
+    height: 300px;
+    overflow: hidden;
+    border-radius: 28px;
+  }
+  .profile-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
+  }
+  .experience-badge {
+    position: absolute;
+    bottom: 12px;
+    right: 12px;
+    z-index: 2;
+  }
+</style>
 </head>
 <body>
 <nav class="glass-nav">
@@ -39,7 +61,7 @@
 <div class="about-content">
 <div class="profile-wrapper">
 <div class="profile-frame">
-<img src="./myphoto.jpg.png" alt="Navamuthu Professional Portrait" class="profile-img">
+<img src="profile.png" alt="Navamuthu Professional Portrait" class="profile-img">
 <div class="experience-badge">
 <span class="exp-year">3rd</span>
 <span class="exp-text">Year AI Student</span>
@@ -154,7 +176,7 @@ My expertise lies in crafting seamless <strong>Full-Stack applications</strong> 
 <div class="project-card">
 <div class="badge">Internship Portal</div>
 <h3>Campus Connect</h3>
-<p>A specialized platform for college internships.</p>
+<p>A specialized platform that helps students track and apply for internship opportunities efficiently.</p>
 <div class="tech-tags">
 <span class="tech-tag">HTML</span>
 <span class="tech-tag">CSS</span>
@@ -166,7 +188,7 @@ My expertise lies in crafting seamless <strong>Full-Stack applications</strong> 
 <div class="project-card">
 <div class="badge">Real-time Tracker</div>
 <h3>Where is My College Bus</h3>
-<p>Live transportation tracking system.</p>
+<p>A live transportation tracking system that shows college bus locations in real time, using Google Sheets as a low-cost database.</p>
 <div class="tech-tags">
 <span class="tech-tag">HTML</span>
 <span class="tech-tag">CSS</span>
@@ -203,15 +225,15 @@ My expertise lies in crafting seamless <strong>Full-Stack applications</strong> 
 <i class="fas fa-map-marker-alt"></i>
 <div class="c-info">
 <label>Location</label>
-<span>Sivakasi, Tamil Nadu</span>
+<span>Dindigul, Tamil Nadu</span>
 </div>
 </div>
 </div>
 </div>
-<form class="contact-form">
-<input type="text" placeholder="Your Name" required>
-<input type="email" placeholder="Your Email" required>
-<textarea placeholder="Tell me about your project..." rows="5" required></textarea>
+<form class="contact-form" action="mailto:navamuthu2007@gmail.com" method="post" enctype="text/plain">
+<input type="text" name="name" placeholder="Your Name" required>
+<input type="email" name="email" placeholder="Your Email" required>
+<textarea name="message" placeholder="Tell me about your project..." rows="5" required></textarea>
 <button type="submit" class="btn">Send Message <i class="fas fa-paper-plane"></i></button>
 </form>
 </div>
@@ -233,27 +255,24 @@ My expertise lies in crafting seamless <strong>Full-Stack applications</strong> 
 const navLinks = document.querySelectorAll('.nav-link');
 const indicator = document.querySelector('.indicator');
 function moveIndicator(element) {
-if(element) {
-indicator.style.left = element.offsetLeft + 'px';
-indicator.style.width = element.offsetWidth + 'px';
-}
+  if (element) {
+    indicator.style.left = element.offsetLeft + 'px';
+    indicator.style.width = element.offsetWidth + 'px';
+  }
 }
 const activeLink = document.querySelector('.nav-link.active');
 if (activeLink) {
-window.addEventListener('load', () => moveIndicator(activeLink));
+  window.addEventListener('load', () => moveIndicator(activeLink));
 }
 navLinks.forEach(link => {
-link.addEventListener('mouseenter', (e) => {
-moveIndicator(e.currentTarget);
-});
-link.addEventListener('mouseleave', () => {
-const currentActive = document.querySelector('.nav-link.active');
-moveIndicator(currentActive);
-});
-link.addEventListener('click', (e) => {
-navLinks.forEach(l => l.classList.remove('active'));
-e.currentTarget.classList.add('active');
-});
+  link.addEventListener('mouseenter', (e) => moveIndicator(e.currentTarget));
+  link.addEventListener('mouseleave', () => {
+    moveIndicator(document.querySelector('.nav-link.active'));
+  });
+  link.addEventListener('click', (e) => {
+    navLinks.forEach(l => l.classList.remove('active'));
+    e.currentTarget.classList.add('active');
+  });
 });
 </script>
 </body>
