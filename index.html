@@ -8,12 +8,16 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 <style>
+  html { scroll-behavior: smooth; }
+  img { max-width: 100%; }
+
   .profile-frame {
     position: relative;
     width: 300px;
     height: 300px;
     overflow: hidden;
     border-radius: 28px;
+    margin: 0 auto;
   }
   .profile-img {
     width: 100%;
@@ -27,6 +31,51 @@
     bottom: 12px;
     right: 12px;
     z-index: 2;
+  }
+
+  @media (max-width: 768px) {
+    section { padding: 4rem 5%; }
+    h1 { font-size: 2rem; line-height: 1.25; }
+    .section-title { font-size: 1.8rem; text-align: center; }
+
+    .glass-nav { width: 92%; max-width: 360px; }
+
+    .btn-group {
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      gap: 12px;
+      width: 100%;
+    }
+    .btn-group .btn { width: 100%; text-align: center; justify-content: center; }
+
+    .about-container,
+    .about-content {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 24px;
+      width: 100%;
+    }
+    .profile-frame { width: 240px; height: 240px; }
+    .about-text { text-align: center; width: 100%; }
+
+    .about-stats,
+    .about-pills,
+    .skills-grid,
+    .project-grid,
+    .contact-wrapper {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      width: 100%;
+    }
+    .skills-grid { grid-template-columns: repeat(2, 1fr); }
+    .about-pills { grid-template-columns: repeat(2, 1fr); }
+
+    .contact-box,
+    .contact-form { width: 100%; }
+    .c-info span { word-break: break-all; font-size: 0.9rem; }
   }
 </style>
 </head>
@@ -61,7 +110,7 @@
 <div class="about-content">
 <div class="profile-wrapper">
 <div class="profile-frame">
-<img src="profile.png" alt="Navamuthu Professional Portrait" class="profile-img">
+<img src="profile.png" onerror="this.onerror=null;this.src='My%20Pic';" alt="Navamuthu Professional Portrait" class="profile-img">
 <div class="experience-badge">
 <span class="exp-year">3rd</span>
 <span class="exp-text">Year AI Student</span>
