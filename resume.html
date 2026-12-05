@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Navamuthu S | Resume</title>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=Lora:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  :root { --teal: #5f9393; --peach: #ecc9ba; --ink: #222; }
+  body { background: #d9d6cc; font-family: 'Lora', serif; color: var(--ink); padding: 20px 0 60px; }
+  -webkit-print-color-adjust: exact;
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+
+  .toolbar { text-align: center; margin-bottom: 16px; }
+  .toolbar button, .toolbar a {
+    background: var(--teal); color: #fff; border: 0; padding: 10px 22px; margin: 0 6px;
+    border-radius: 6px; font: 700 14px 'Lato', sans-serif; cursor: pointer; text-decoration: none; display: inline-block;
+  }
+
+  .page {
+    width: 210mm; min-height: 297mm; margin: 0 auto; background: #fff;
+    display: grid; grid-template-columns: 72mm 1fr; box-shadow: 0 6px 24px rgba(0,0,0,.25);
+  }
+
+  .side { background: var(--teal); color: #fff; padding: 10mm 7mm; font-family: 'Lato', sans-serif; }
+  .photo {
+    width: 48mm; height: 48mm; border-radius: 50%; border: 1.2mm solid #fff;
+    overflow: hidden; margin: 0 auto 8mm; background: #fff;
+  }
+  .photo img { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }
+
+  .side h3 { font-size: 11pt; letter-spacing: 2px; text-transform: uppercase; margin: 6mm 0 3mm; font-weight: 900; }
+  .side p, .side li { font-size: 9pt; line-height: 1.55; font-weight: 400; opacity: .96; }
+  .side ul { list-style: none; }
+  .side li { margin-bottom: 1.6mm; }
+  .contact li { display: flex; gap: 8px; align-items: flex-start; word-break: break-word; }
+  .contact i { width: 14px; margin-top: 3px; }
+  .side a { color: #fff; text-decoration: none; }
+
+  .main { display: flex; flex-direction: column; }
+  .head { background: var(--peach); padding: 14mm 9mm 10mm; margin-top: 8mm; }
+  .head h1 { font-family: 'Lato', sans-serif; font-weight: 900; font-size: 25pt; line-height: 1.05; letter-spacing: 1px; text-transform: uppercase; }
+  .head p { font-style: italic; font-size: 11pt; margin-top: 2mm; }
+
+  .content { padding: 7mm 9mm; }
+  .sec { margin-bottom: 5.5mm; }
+  .sec h2 {
+    font-family: 'Lato', sans-serif; font-size: 11pt; letter-spacing: 2px; text-transform: uppercase;
+    display: flex; align-items: center; gap: 8px; margin-bottom: 2.5mm; font-weight: 900;
+  }
+  .sec h2 i { color: var(--teal); font-size: 12pt; }
+  .item { margin-bottom: 2.6mm; }
+  .item b { font-family: 'Lato', sans-serif; font-size: 9pt; letter-spacing: .8px; text-transform: uppercase; display: block; }
+  .item span, .sec li { font-size: 9pt; line-height: 1.5; }
+  .item em { color: #555; }
+  .sec ul { padding-left: 4.5mm; }
+  .sec li { margin-bottom: 1mm; }
+  .tags { font-family: 'Lato', sans-serif; font-size: 7.8pt; color: var(--teal); font-weight: 700; }
+
+  @media (max-width: 800px) {
+    .page { width: 100%; grid-template-columns: 1fr; }
+    .head { margin-top: 0; }
+  }
+  @media print {
+    body { background: #fff; padding: 0; }
+    .toolbar { display: none; }
+    .page { box-shadow: none; margin: 0; }
+    @page { size: A4; margin: 0; }
+  }
+</style>
+</head>
+<body>
+
+<div class="toolbar">
+  <button onclick="window.print()"><i class="fas fa-download"></i> Download PDF</button>
+  <a href="index.html"><i class="fas fa-arrow-left"></i> Back to Portfolio</a>
+</div>
+
+<div class="page">
+  <aside class="side">
+    <div class="photo"><img src="profile.png" alt="Navamuthu S"></div>
+
+    <h3>Profile</h3>
+    <p>3rd-year AI &amp; Data Science student building intelligent systems, from RAG-powered chatbots to full-stack ML applications. Seeking an AI Engineering internship.</p>
+
+    <h3>Contact Me</h3>
+    <ul class="contact">
+      <li><i class="fas fa-phone"></i> +91 98849 87918</li>
+      <li><i class="fas fa-envelope"></i> navamuthu2007@gmail.com</li>
+      <li><i class="fas fa-location-dot"></i> Dindigul, Tamil Nadu</li>
+      <li><i class="fab fa-github"></i> <a href="https://github.com/navamuthus">github.com/navamuthus</a></li>
+      <li><i class="fab fa-linkedin"></i> <a href="https://www.linkedin.com/in/navamuthus">linkedin.com/in/navamuthus</a></li>
+      <li><i class="fas fa-globe"></i> <a href="https://navamuthus.github.io/My_Protfolio/">navamuthus.github.io/My_Protfolio</a></li>
+    </ul>
+
+    <h3>Technical Skills</h3>
+    <ul>
+      <li>Python, C, HTML, CSS, JavaScript</li>
+      <li>Flask, Flutter, Dart</li>
+      <li>LangChain, RAG, Gemini API</li>
+      <li>Scikit-learn, Streamlit</li>
+      <li>Pandas, NumPy, Matplotlib</li>
+      <li>SQL, MongoDB Atlas, ChromaDB</li>
+      <li>Git, GitHub, Google Sheets API</li>
+    </ul>
+
+    <h3>Language</h3>
+    <ul>
+      <li>Tamil (Native)</li>
+      <li>English (Professional)</li>
+    </ul>
+  </aside>
+
+  <main class="main">
+    <div class="head">
+      <h1>Navamuthu<br>S</h1>
+      <p>AI &amp; Data Science Student</p>
+    </div>
+
+    <div class="content">
+      <section class="sec">
+        <h2><i class="fas fa-caret-right"></i> Education</h2>
+        <div class="item">
+          <b>Renganayagi Varatharaj College of Engineering</b>
+          <span><em>B.Tech in Artificial Intelligence and Data Science | 2024 - 2028</em></span>
+        </div>
+        <div class="item">
+          <b>St. Antony's Higher Secondary School</b>
+          <span><em>HSC and SSLC, Dindigul</em></span>
+        </div>
+      </section>
+
+      <section class="sec">
+        <h2><i class="fas fa-caret-right"></i> Projects</h2>
+        <div class="item">
+          <b>HR Policy RAG Chatbot</b>
+          <span>Answers company policy questions using RAG, with role-based access, voice input/output, analytics dashboard and email escalation to HR.</span>
+          <div class="tags">Flask · LangChain · Gemini API · MongoDB Atlas · ChromaDB</div>
+        </div>
+        <div class="item">
+          <b>Smart Salon &amp; Parlour</b>
+          <span>Booking platform where customers browse services, book appointments and manage schedules in real time, with an admin workflow.</span>
+          <div class="tags">Python · Full-Stack · REST API</div>
+        </div>
+        <div class="item">
+          <b>Email Spam Detection</b>
+          <span>ML classifier that detects spam emails in real time, deployed as an interactive web app.</span>
+          <div class="tags">Python · Scikit-learn · Streamlit</div>
+        </div>
+        <div class="item">
+          <b>Campus Connect (Internship Portal)</b>
+          <span>Platform that helps students track and apply for internships efficiently.</span>
+          <div class="tags">HTML · CSS · JavaScript</div>
+        </div>
+        <div class="item">
+          <b>College Bus Tracking System</b>
+          <span>Real-time college bus tracking using Google Sheets as a low-cost database.</span>
+          <div class="tags">HTML · CSS · JavaScript · Google Sheets</div>
+        </div>
+      </section>
+
+      <section class="sec">
+        <h2><i class="fas fa-caret-right"></i> Certifications</h2>
+        <ul>
+          <li>MongoDB Professional Certification</li>
+          <li>IBM AI / Data Science Specialization</li>
+          <li>NPTEL: Python for Data Analytics, Machine Learning, GenAI, Deep Learning</li>
+          <li>8 other professional achievement certificates</li>
+        </ul>
+      </section>
+
+      <section class="sec">
+        <h2><i class="fas fa-caret-right"></i> Key Competencies</h2>
+        <ul>
+          <li>Problem solving and logical reasoning</li>
+          <li>Full-stack project implementation</li>
+          <li>Team collaboration with M. Tamilselvan, M. Praveen Kumar, R. Gopi Krishnan</li>
+          <li>Fast learner of GenAI and Deep Learning</li>
+        </ul>
+      </section>
+    </div>
+  </main>
+</div>
+
+</body>
+</html>
